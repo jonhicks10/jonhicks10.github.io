@@ -102,9 +102,9 @@ h2 {
 }
 
 #interests li:hover {
-    background: #000;
-    color: #fff;
-    border-color: #000;
+    background: #ffffff;
+    color: #ffffff;
+    border-color: #ffffff;
     transform: translateY(-2px);
 }
 #interests h3 {
@@ -112,14 +112,14 @@ h2 {
 }
 
 #interests li {
-    background: #ffe8ec;
-    border-color: #ffffff;
-    color: #625e65;
+    background: #ffffff;
+    border-color: #000000;
+    color: #000000;
 }
 
 #interests li:hover {
-    background: #ffffff;
-    color: #000000;
+    background: #000000d0;
+    color: #ffffff;
 }
 
 .sidebar-img {
@@ -156,7 +156,7 @@ nav h1 {
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.2em;
-    color: #000;
+    color: #000000;
 }
 
 #nav-ul {
@@ -168,7 +168,7 @@ nav h1 {
 }
 
 .nav-li a {
-    color: #000000;
+    color: #ffffff;
     text-decoration: none;
     font-size: 0.85rem;
     font-weight: 500;
@@ -178,24 +178,79 @@ nav h1 {
 }
 
 .nav-li a:hover {
-    background: #000;
-    color: #fff;
+    background: #fefefe;
+    color: #000000;
 }
 nav {
-    background: #ffffff;
-    border-color: #1a1a2e;
+    background: #000000;
+    border-color: #ffffff;
 }
 
 nav h1 {
-    color: #000000;
+    color: #ebd7d7;
 }
 
 .nav-li a {
-    color: #000000;
+    color: #ffffff
+;
 }
 
 .nav-li a:hover {
-    background: #7c7c7c;
-    color: #fff;
+    background: #ffffff;
+    color: #000000;
 }
 
+
+
+/* Portfolio styles */
+.content h1 {
+  color: rgb(255, 255, 255);
+}
+
+#portfolio {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#portfolio li {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#portfolio a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  color: #444;
+  padding: 16px 20px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  background: #fff;
+  border: 1px solid #000000;
+  border-radius: 12px;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+#portfolio a:hover {
+  background: #000;
+  color: #000000;
+  transform: translateX(4px);
+}
+
+#portfolio a::after {
+  content: "->";
+  font-size: 0.85rem;
+  opacity: 0.4;
+  transition: opacity 0.25s ease;
+  white-space: nowrap;
+}
+
+#portfolio a:hover::after {
+  opacity: 1;
+}
